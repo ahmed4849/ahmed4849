@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080e1b,50:0f243d,100:1a4b6e&height=210&section=header&text=Muhammad%20Ahmad&fontSize=48&fontColor=f4f0e7&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%26%20Angular%20Developer%20%E2%80%A2%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=77e6ee" alt="Muhammad Ahmad Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080e1b,50:0f243d,100:1a4b6e&height=210&section=header&text=Muhammad%20Ahmad&fontSize=48&fontColor=f4f0e7&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=77e6ee" alt="Muhammad Ahmad Banner" />
 
 <!-- Quick Action Pills -->
 <p>
