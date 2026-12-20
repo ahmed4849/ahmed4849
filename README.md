@@ -59,22 +59,59 @@ const developer = {
 
 ### 🛠️ Tech Stack
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cangular%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cbootstrap%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cgithub%2Cpostman&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cangular%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cbootstrap%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cgithub%2Cpostman&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cangular%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cbootstrap%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cgithub%2Cpostman&perline=8&theme=light" alt="Core Tech Stack" />
-  </picture>
-</div>
-
-<br/>
-
-| Layer | Technologies & Patterns |
-| :--- | :--- |
-| **Backend & APIs** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-2563eb?style=flat-square&logo=dotnet&logoColor=white) ![EF Core](https://img.shields.io/badge/EF_Core-1d4ed8?style=flat-square) ![CQRS](https://img.shields.io/badge/CQRS_%26_MediatR-3b82f6?style=flat-square) ![JWT](https://img.shields.io/badge/JWT_%26_RBAC-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
-| **Databases** | ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Query Tuning](https://img.shields.io/badge/N%2B1_Optimization-0ea5e9?style=flat-square) |
-| **Frontend** | ![Angular](https://img.shields.io/badge/Angular_19-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-1e293b?style=flat-square&logo=threedotjs&logoColor=white) |
-| **DevOps & AI** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Hangfire](https://img.shields.io/badge/Hangfire-0284c7?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama_%26_RAG-2563eb?style=flat-square) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-0ea5e9?style=flat-square) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend &amp; Architecture</h4>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+        <img src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8" />
+        <img src="https://img.shields.io/badge/ASP.NET_Core-1d4ed8?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+        <img src="https://img.shields.io/badge/EF_Core-0f172a?style=for-the-badge" alt="EF Core" />
+        <img src="https://img.shields.io/badge/CQRS_%26_MediatR-2563eb?style=for-the-badge" alt="CQRS & MediatR" />
+        <img src="https://img.shields.io/badge/JWT_%26_RBAC-1e293b?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT & RBAC" />
+        <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎨 Frontend &amp; UI</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Angular_19-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular 19" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/Three.js-0f172a?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗄️ Databases &amp; Performance</h4>
+      <p>
+        <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Migrations-0ea5e9?style=for-the-badge" alt="Migrations" />
+        <img src="https://img.shields.io/badge/N%2B1_Tuning-2563eb?style=for-the-badge" alt="N+1 Tuning" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🐳 DevOps, Jobs &amp; Applied AI</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Hangfire-0284c7?style=for-the-badge" alt="Hangfire" />
+        <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
+        <img src="https://img.shields.io/badge/Ollama_%26_RAG-1d4ed8?style=for-the-badge" alt="Ollama & RAG" />
+        <img src="https://img.shields.io/badge/Agentic_AI-0ea5e9?style=for-the-badge" alt="Agentic AI" />
+        <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git & GitHub" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -99,21 +136,21 @@ const developer = {
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=github_dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=default" />
-  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=default" alt="GitHub Profile Summary" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=default" alt="GitHub Profile Summary" />
 </picture>
 
 <br/>
 
-<!-- Adaptive Stats + Streak Side by Side -->
+<!-- Adaptive Stats + Streak Full-Width Side by Side -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&count_private=true" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&count_private=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&count_private=true" alt="GitHub Stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ahmed4849&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=79c0ff&currStreakLabel=58a6ff" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ahmed4849&theme=default&hide_border=false&stroke=e2e8f0&border=e2e8f0&background=ffffff&ring=2563eb&fire=2563eb&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=2563eb&sideLabels=334155&dates=64748b" />
-  <img height="170" src="https://streak-stats.demolab.com?user=ahmed4849&theme=default&hide_border=false&stroke=e2e8f0&border=e2e8f0&background=ffffff&ring=2563eb&fire=2563eb&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=2563eb&sideLabels=334155&dates=64748b" alt="GitHub Streak" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=ahmed4849&theme=default&hide_border=false&stroke=e2e8f0&border=e2e8f0&background=ffffff&ring=2563eb&fire=2563eb&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=2563eb&sideLabels=334155&dates=64748b" alt="GitHub Streak" />
 </picture>
 
 <br/>
