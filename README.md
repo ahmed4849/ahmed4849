@@ -165,11 +165,16 @@ const developer = {
 
 <br/>
 
-<!-- Adaptive Top Languages -->
+<!-- Adaptive Top Languages + Productive Time Full-Width Side by Side -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&include_all_commits=true&count_private=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&include_all_commits=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&include_all_commits=true&count_private=true" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&count_private=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&count_private=true" alt="Top Languages" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahmed4849&theme=github_dark&utcOffset=5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahmed4849&theme=default&utcOffset=5" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahmed4849&theme=default&utcOffset=5" alt="Productive Time (PKT)" />
 </picture>
 
 </div>
