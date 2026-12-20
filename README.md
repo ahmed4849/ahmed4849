@@ -2,9 +2,9 @@
 
 <!-- Adaptive Light/Dark Header Banner -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:112240,100:1d4ed8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=f0f6fc&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=79c0ff" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" alt="M. Ahmed Banner" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:112240%2C100:1d4ed8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=f0f6fc&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=79c0ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a%2C50:2563eb%2C100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a%2C50:2563eb%2C100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" alt="M. Ahmed Banner" />
 </picture>
 
 <!-- Quick Action Pills -->
@@ -61,9 +61,9 @@ const developer = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,tailwind,bootstrap,mysql,sqlite,docker,git,github,postman&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,tailwind,bootstrap,mysql,sqlite,docker,git,github,postman&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,tailwind,bootstrap,mysql,sqlite,docker,git,github,postman&perline=8&theme=light" alt="Core Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cangular%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cbootstrap%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cgithub%2Cpostman&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cangular%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cbootstrap%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cgithub%2Cpostman&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cangular%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cbootstrap%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cgithub%2Cpostman&perline=8&theme=light" alt="Core Tech Stack" />
   </picture>
 </div>
 
@@ -106,9 +106,9 @@ const developer = {
 
 <!-- Adaptive Stats + Streak Side by Side -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&include_all_commits=true&count_private=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&count_private=true" alt="GitHub Stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ahmed4849&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=79c0ff&currStreakLabel=58a6ff" />
@@ -141,7 +141,7 @@ const developer = {
 
 <!-- Adaptive Footer Banner -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:112240,100:0d1117&height=95&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:2563eb,100:1e3a8a&height=95&section=footer" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:2563eb,100:1e3a8a&height=95&section=footer" alt="Footer Wave" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8%2C50:112240%2C100:0d1117&height=95&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8%2C50:2563eb%2C100:1e3a8a&height=95&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8%2C50:2563eb%2C100:1e3a8a&height=95&section=footer" alt="Footer Wave" />
 </picture>
