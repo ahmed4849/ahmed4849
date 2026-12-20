@@ -1,10 +1,10 @@
 <div align="center">
 
-<!-- Adaptive Light/Dark Header Banner -->
+<!-- Adaptive Animated Light/Dark Hero Banner -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:112240%2C100:1d4ed8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=f0f6fc&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=79c0ff" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a%2C50:2563eb%2C100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a%2C50:2563eb%2C100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" alt="M. Ahmed Banner" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img width="100%" src="./assets/hero-dark.svg" alt="M. Ahmed — Full Stack .NET & Angular Developer" />
 </picture>
 
 <!-- Quick Action Pills -->
@@ -37,6 +37,16 @@
 ---
 
 ### 🧭 Engineering Focus
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
+    <img width="100%" src="./assets/pipeline-dark.svg" alt="Animated .NET 8 and Angular Architecture Pipeline" />
+  </picture>
+</div>
+
+<br/>
 
 ```ts
 const developer = {
