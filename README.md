@@ -1,15 +1,19 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080e1b,50:0f243d,100:1a4b6e&height=210&section=header&text=Muhammad%20Ahmad&fontSize=48&fontColor=f4f0e7&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=77e6ee" alt="Muhammad Ahmad Banner" />
+<!-- Adaptive Light/Dark Header Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:112240,100:1d4ed8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=f0f6fc&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=79c0ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=200&section=header&text=M.%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%7C%20Angular%20%7C%20Local%20AI%20(Ollama%20%2F%20RAG)&descAlignY=60&descSize=16&descColor=e0f2fe" alt="M. Ahmed Banner" />
+</picture>
 
 <!-- Quick Action Pills -->
 <p>
   <a href="https://nextjs-portfolio-gamma-six.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Site-77e6ee?style=for-the-badge&logo=vercel&logoColor=080e1b" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
   <a href="https://nextjs-portfolio-gamma-six.vercel.app/Muhammad_Ahmad_CV.pdf">
-    <img src="https://img.shields.io/badge/Resume-Download_CV-111a2c?style=for-the-badge&logo=readthedocs&logoColor=77e6ee" alt="Download CV" />
+    <img src="https://img.shields.io/badge/Resume-Download_CV-0ea5e9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV" />
   </a>
   <a href="https://www.linkedin.com/in/m-ahmed-4849as">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -23,9 +27,9 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=ahmed4849&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Experience-1%2B%20Year%20%40%20Encodal-111a2c?style=flat-square&labelColor=0f243d&color=77e6ee" alt="Experience" />
-  <img src="https://img.shields.io/badge/Location-Faisalabad%2C%20Pakistan-111a2c?style=flat-square&labelColor=0f243d&color=ffc3a4" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=ahmed4849&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Experience-1%2B%20Year%20%40%20Encodal-2563eb?style=flat-square&labelColor=1e293b" alt="Experience" />
+  <img src="https://img.shields.io/badge/Location-Faisalabad%2C%20Pakistan-0ea5e9?style=flat-square&labelColor=1e293b" alt="Location" />
 </p>
 
 </div>
@@ -36,10 +40,10 @@
 
 ```ts
 const developer = {
-  name: "Muhammad Ahmad",
+  name: "M. Ahmed",
   role: "Full Stack .NET Developer @ Encodal",
   backend: ["C#", ".NET 8", "ASP.NET Core", "Clean Architecture", "CQRS / MediatR", "EF Core", "Hangfire"],
-  frontend: ["Angular 19", "TypeScript", "Next.js", "Tailwind CSS", "RxJS"],
+  frontend: ["Angular 19", "TypeScript", "JavaScript", "Tailwind CSS", "Bootstrap", "RxJS"],
   databases: ["SQL Server", "MySQL", "SQLite"],
   appliedAI: ["Ollama (Local LLM)", "RAG", "NL-to-SQL", "Agentic AI"],
   devops: ["Docker", "SonarQube", "Git / GitHub", "Swagger"],
@@ -48,25 +52,29 @@ const developer = {
 ```
 
 - **Backend Systems:** Building production multi-tenant ERP & REST APIs in **C# / .NET 8** using Clean Architecture, CQRS/MediatR, EF Core (N+1 optimization), JWT/RBAC, and Hangfire background jobs.
-- **Frontend Craft:** Developing modular **Angular 19** & **Next.js** dashboards with reactive forms, RxJS, and permission-based UI guards.
+- **Frontend Craft:** Developing modular **Angular 19** & **TypeScript** dashboards with reactive forms, RxJS, and permission-based UI guards.
 - **On-Premise AI:** Integrating local **Ollama** LLMs, **RAG**, and read-only natural-language-to-SQL assistants into business applications with full data privacy.
 
 ---
 
-### 🛠️ Grouped Tech Stack
+### 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,nextjs,js,tailwind,bootstrap,mysql,sqlite,docker,git,github,postman&perline=7" alt="Core Tech Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,tailwind,bootstrap,mysql,sqlite,docker,git,github,postman&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,tailwind,bootstrap,mysql,sqlite,docker,git,github,postman&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,tailwind,bootstrap,mysql,sqlite,docker,git,github,postman&perline=8&theme=light" alt="Core Tech Stack" />
+  </picture>
 </div>
 
 <br/>
 
 | Layer | Technologies & Patterns |
 | :--- | :--- |
-| **Backend & APIs** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-0f243d?style=flat-square&logo=dotnet&logoColor=77e6ee) ![EF Core](https://img.shields.io/badge/EF_Core-111a2c?style=flat-square&color=1e3a5f) ![CQRS](https://img.shields.io/badge/CQRS_%26_MediatR-111a2c?style=flat-square&color=1e3a5f) ![JWT](https://img.shields.io/badge/JWT_%26_RBAC-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
-| **Databases** | ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Query Tuning](https://img.shields.io/badge/N%2B1_Optimization-111a2c?style=flat-square&color=1e3a5f) |
-| **Frontend** | ![Angular](https://img.shields.io/badge/Angular_19-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) |
-| **DevOps & AI** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Hangfire](https://img.shields.io/badge/Hangfire-111a2c?style=flat-square&color=1e3a5f) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama_%26_RAG-0f243d?style=flat-square&color=0ea5e9) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-111a2c?style=flat-square&color=77e6ee&labelColor=0f243d) |
+| **Backend & APIs** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-2563eb?style=flat-square&logo=dotnet&logoColor=white) ![EF Core](https://img.shields.io/badge/EF_Core-1d4ed8?style=flat-square) ![CQRS](https://img.shields.io/badge/CQRS_%26_MediatR-3b82f6?style=flat-square) ![JWT](https://img.shields.io/badge/JWT_%26_RBAC-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
+| **Databases** | ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Query Tuning](https://img.shields.io/badge/N%2B1_Optimization-0ea5e9?style=flat-square) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular_19-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-1e293b?style=flat-square&logo=threedotjs&logoColor=white) |
+| **DevOps & AI** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Hangfire](https://img.shields.io/badge/Hangfire-0284c7?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama_%26_RAG-2563eb?style=flat-square) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-0ea5e9?style=flat-square) |
 
 ---
 
@@ -74,12 +82,12 @@ const developer = {
 
 | Project | Role & Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **Developer Portfolio** | Personal · `Next.js 16` `TypeScript` `Tailwind` | Interactive `.NET 8` architecture workflow trace, real app previews & 10 verified certificates | [Live Site](https://nextjs-portfolio-gamma-six.vercel.app) · [Repo](https://github.com/ahmed4849/nextjs-portfolio) |
 | **EStore ERP** | Team · `ASP.NET Core` `Angular` `CQRS` `Hangfire` | Multi-tenant e-commerce & inventory ERP, Chart of Accounts, Sales/Purchase Returns & QuestPDF reports | *Team Project* |
 | **TechLogX AI** | Company · `.NET 8` `Angular 19` `MySQL` `Ollama` `Docker` | Fleet & HR ERP with read-only NL-to-SQL local LLM assistant, payroll & shift calculations | *Company Project* |
 | **Employee Management System** | Personal · `ASP.NET Core` `Angular` `EF Core` `JWT` | Employees, projects & timesheets with RBAC and Draft → Submitted → Approved/Rejected workflow | *Private Repo* |
 | **E-Commerce Web API** | Personal · `ASP.NET Core` `EF Core` `SQL Server` `JWT` | Catalog, cart, orders & order tracking APIs with AutoMapper DTOs and Bootstrap UI | [GitHub](https://github.com/ahmed4849/Backend-Api) |
 | **3D Interactive Portfolio** | Personal · `Angular` `Three.js` `Tailwind` | Space-themed 3D interactive developer showcase deployed on Vercel | [Live Site](https://portfolio-angular-opal.vercel.app) |
+| **Developer Portfolio** | Personal · `Live Showcase` | Interactive `.NET 8` architecture workflow trace, real project previews & 10 verified certificates | [Live Site](https://nextjs-portfolio-gamma-six.vercel.app) |
 
 ---
 
@@ -87,19 +95,35 @@ const developer = {
 
 <div align="center">
 
-<!-- Full-Width Profile Summary & Contribution Chart -->
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=tokyonight" alt="GitHub Profile Summary" />
+<!-- Adaptive Full-Width Profile Summary & Contribution Chart -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=default" />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed4849&theme=default" alt="GitHub Profile Summary" />
+</picture>
 
 <br/>
 
-<!-- Stats + Streak Side by Side -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=77e6ee&icon_color=ffc3a4&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://streak-stats.demolab.com?user=ahmed4849&theme=tokyonight&hide_border=true&background=0d1117&ring=77e6ee&fire=ffc3a4&currStreakLabel=77e6ee" alt="GitHub Streak" />
+<!-- Adaptive Stats + Streak Side by Side -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&include_all_commits=true&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmed4849&show_icons=true&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&icon_color=2563eb&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ahmed4849&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=79c0ff&currStreakLabel=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ahmed4849&theme=default&hide_border=false&stroke=e2e8f0&border=e2e8f0&background=ffffff&ring=2563eb&fire=2563eb&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=2563eb&sideLabels=334155&dates=64748b" />
+  <img height="170" src="https://streak-stats.demolab.com?user=ahmed4849&theme=default&hide_border=false&stroke=e2e8f0&border=e2e8f0&background=ffffff&ring=2563eb&fire=2563eb&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=2563eb&sideLabels=334155&dates=64748b" alt="GitHub Streak" />
+</picture>
 
 <br/>
 
-<!-- Top Languages -->
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=77e6ee&include_all_commits=true&count_private=true" alt="Top Languages" />
+<!-- Adaptive Top Languages -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&include_all_commits=true&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&include_all_commits=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed4849&layout=compact&theme=default&hide_border=false&border_color=e2e8f0&title_color=2563eb&include_all_commits=true&count_private=true" alt="Top Languages" />
+</picture>
 
 </div>
 
@@ -111,9 +135,13 @@ const developer = {
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmed4849/ahmed4849/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmed4849/ahmed4849/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/ahmed4849/ahmed4849/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/ahmed4849/ahmed4849/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
-<!-- Footer Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a4b6e,50:0f243d,100:080e1b&height=100&section=footer" alt="Footer Wave" />
+<!-- Adaptive Footer Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:112240,100:0d1117&height=95&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:2563eb,100:1e3a8a&height=95&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:2563eb,100:1e3a8a&height=95&section=footer" alt="Footer Wave" />
+</picture>
